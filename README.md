@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hola, sou Karen 👋
+Estudiante de Ingeniería Electrónica UTN-FRH
 <!--
 **KarenFlorenciaAbigailGatica/KarenFlorenciaAbigailGatica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
